@@ -6,7 +6,7 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc202202-unix/files/7931015/2022_unix_pre.pdf)
+[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc202202-unix/blob/main/documents/202108unix_pre.pdf)
 
 * 上のテキストに目を通す
 
@@ -15,7 +15,7 @@
 * UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
  - Macをお使いの場合は「ターミナル」(アプリケーション -> ユーティリティ)を起動して使うこと
 
- - Windowsをお使いの場合は [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202202-unix/blob/main/docum) を参考のこと
+ - Windowsをお使いの場合は [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202202-unix/blob/main/documents/WSL.pdf) を参考のこと
 
 + $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します 
 + 返ってくる結果から、それぞれ何か行われているか考えてみてください
