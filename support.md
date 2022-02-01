@@ -10,4 +10,4 @@
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法
 * [[Mac|Mac_app]]
-* [[Windows|new_win_app]]
+* [[Windows|win_app]]
