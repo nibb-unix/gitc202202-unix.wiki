@@ -33,7 +33,7 @@
 * [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/4_format.pdf]]
 * [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/5_ngs.pdf]]
 * [[エディタとスクリプト|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/6_editor.pdf]]
-* [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/7.text.pdf]]
+* [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/7_text.pdf]]
 * [[生物情報解析システムの紹介|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/8_bias5.pdf]]
 * [[おわりに|]]
 
