@@ -34,7 +34,6 @@
 * [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/5_ngs.pdf]]
 * [[エディタとスクリプト|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/6_editor.pdf]]
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/7_text.pdf]]
-* [[生物情報解析システムの紹介|https://github.com/nibb-unix/gitc202202-unix/blob/main/textbook/8_bias5.pdf]]
 * [[おわりに|]]
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
