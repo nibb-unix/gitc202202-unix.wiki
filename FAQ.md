@@ -2,7 +2,7 @@
 
 #### HTSeq が pip3　でインストールできない（macOS）
 
-最近のmacOSでターミナル.appを使用すると、シェルが zsh になります。このままHomebrewのインストールはできるのですが、Python をインストールすると、Python3 での参照先がズレてしまいます。このため、"pip3 -V" を実行してもエラーがでます。
+最近のmacOSでターミナル.appを使用すると、シェルが zsh になります。このままHomebrewのインストールはできるのですが、brewコマンドでPython をインストールすると、Python3 での参照先がズレてしまいます。このため、"pip3 -V" を実行してもエラーがでます。
 
 ```
 pip3 -V
@@ -13,10 +13,14 @@ Traceback (most recent call last):
  ...（以下エラーメッセージ）
 ```
 
-これを避けるためには、一旦シェルを bash にします。　pip3 -V を実行して、バージョンが表示されることを確認してください。
+これを避けるためには、pip3 の実行を /usr/local/bin/pip3 から直接実行するか、 一旦シェルを bash にします。　pip3 -V を実行して、バージョンが表示されることを確認してください。
 
 ```
-シェルをbashにする。
+直接実行する
+
+% /usr/local/bin/pip3 -V
+
+または シェルをbashにしてから pip3を実行する。
 % bash 
 
 The default interactive shell is now zsh.
@@ -27,7 +31,7 @@ bash-3.2$ pip3 -V
 pip 21.3.1 from /usr/local/lib/python3.9/site-packages/pip (python 3.9)
 ```
 
-このようになれば、 "pip3 install HTSeq" を実行してみてください。pipのバージョンが最新でないという旨の警告が出ますが、htseqのインストール自体は success で終了します。
+確認できたら、(zsh) "/usr/local/bin/pip3 install HTSeq" または (bash)"pip3 install HTSeq" を実行してみてください。pipのバージョンが最新でないという旨の警告が出ますが、htseqのインストール自体は success で終了します。
 htseq-count -h を実行して、usageが表示されることを確認してくみてください。
 
 
