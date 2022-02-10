@@ -47,6 +47,15 @@ pip3 install numpy
 pip3 install HTSeq
 ```
 
+9. SRAtoolkitをインストール
+以下のソフトウェアをダウンロードします。
+https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
+DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
+```
+cd ~/Downloads
+cp sratoolkit.2.11.3-mac64/bin/* ~/bin/
+```
+
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
 * [Homebrewの使い方と用語集](https://github.com/nibb-unix/gitc202108-unix/blob/main/documents/brew.pdf)
