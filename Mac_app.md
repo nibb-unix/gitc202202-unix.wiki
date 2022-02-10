@@ -50,11 +50,31 @@ pip3 install HTSeq
 9. SRAtoolkitをインストール(編集中)
 以下のソフトウェアをダウンロードします。<br>
 https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
-DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
+DLしたファイルは、展開したあと、実行形式のファイルを適当な場所にに置きます。
+以下は ~/bin/に置いた例です。
+
 ```
 cd ~/Downloads
-cp sratoolkit.2.11.3-mac64/bin/* /usr/local/bin/
+cp sratoolkit.2.11.3-mac64/bin/* ~/bin/
 ```
+SRAtoolkit の実行には、１回だけ　vdb-config の実行が必要です。
+```
+~/bin/vdb-config --interactive
+```
+画面が変わりGUIになります。各タブは単語の頭文字のキーを押すことによって切り替えることができます。
+以下のように設定します。
+
+CACHE : uを押して使用するメモリを+で足します。1Mくらいでいいでしょう。
+
+それ以外はデフォルトのままで良いでしょう。 sキーを押して設定を保存した後、xキーを押してこのモードを抜けてください。
+
+その後、 sratoolkitのソフト（例えば fastq-dump）をフルパスで実行してみてください。
+
+```
+~/bin/fastq-dump
+```
+usageが表示されればOKです。
+必要なら、 ~/bin/ にコマンドサーチパスを通しておいてください。
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
