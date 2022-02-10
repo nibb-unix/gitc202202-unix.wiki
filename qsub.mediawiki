@@ -1,10 +1,10 @@
 
 ファイルコピー （ローカル端末上からbias5へ）
-  % cd ~/data/5_ngs
+  % cd ~/gitc/data/5_ngs
   % scp ecoli.fastq ecoli_genome.fa username@bias5.nibb.ac.jp:
 
 bias5 にログイン
-  % ssh username@bias5.nibb.ac.jp
+  % ssh user@bias5.nibb.ac.jp
   password: （パスワード）
   [user@bias5-login ~] （ログインした状態）
 
@@ -31,7 +31,7 @@ qsub で実行
   [user@bias5-login ~] exit
 
 ファイルコピー （bias5からローカル端末のカレントディレクトリ上へ）
-  % scp username@bias5.nibb.ac.jp:ecoli.sam .
+  % scp user@bias5.nibb.ac.jp:ecoli.sam .
 
 
-生物情報解析システムWikiページ (http://www.nibb.ac.jp/cproom/wiki3/)
+生物情報解析システムWikiページ (https://biaswiki.nibb.ac.jp/menu/)
