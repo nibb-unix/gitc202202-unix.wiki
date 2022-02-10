@@ -48,8 +48,8 @@ pip3 install HTSeq
 ```
 
 9. SRAtoolkitをインストール
-以下のソフトウェアをダウンロードします。
-https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
+以下のソフトウェアをダウンロードします。<br>
+https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 ```
 cd ~/Downloads
