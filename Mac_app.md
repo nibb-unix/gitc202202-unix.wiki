@@ -53,7 +53,7 @@ https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 ```
 cd ~/Downloads
-cp sratoolkit.2.11.3-mac64/bin/* ~/bin/
+cp sratoolkit.2.11.3-mac64/bin/* /usr/local/bin/
 ```
 
 #### 参考：
