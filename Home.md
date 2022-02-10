@@ -40,6 +40,7 @@
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202202-unix/blob/main/documents/brew.pdf]]
+* [[qsub 実行例|qsub]]
 
 ## 演習問題
 * [[Exercise|Exercise]]
