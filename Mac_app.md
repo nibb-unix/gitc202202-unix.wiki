@@ -47,7 +47,7 @@ pip3 install numpy
 pip3 install HTSeq
 ```
 
-9. SRAtoolkitをインストール(編集中)
+9. SRAtoolkitをインストール
 以下のソフトウェアをダウンロードします。<br>
 https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
 DLしたファイルは、展開したあと、実行形式のファイルを適当な場所にに置きます。
