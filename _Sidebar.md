@@ -14,3 +14,7 @@
 * [[UNIXコマンド早見表|commands]]
 * [[RNA-Seq入門 Wiki|]]
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202202-unix/wiki/]]
+
+## アンケート
+* [受講生の方](https://docs.google.com/forms/d/e/1FAIpQLSdJeREqqx_wnHIfDAPdjFS4VoKB4lHTZ6Rh26W6L7q89HnE3A/viewform)
+* [聴講生の方](https://docs.google.com/forms/d/e/1FAIpQLSdlL98LLGC3nj6IZMEpnkWvbwQYQTbZwTd7b4jnKjpLclVLRA/viewform)
