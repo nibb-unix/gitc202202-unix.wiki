@@ -112,7 +112,9 @@ RhoThreshold  <- round(quantile(nullCosineMatrixForGene, 0.975), 3)
 par(mfrow=c(2,1))
 par(mar=c(4,4,1,1))
 histData   <- hist(
-  obs, main="", 
+  obs, 
+  xlim=c(-1,1),
+  main="", 
   xlab=expression(paste("Observed correlations (", italic(R), ")"))
 )
 abline(v=RhoThreshold, col="magenta")
@@ -123,10 +125,12 @@ text(x=RhoThreshold+0.05, y=max(histData$count),
      adj=c(1,1))
 par(mar=c(5,4,1,1))
 hist(nullCosineMatrixForGene,
+  xlim=c(-1,1),
   main="", 
   xlab=expression(paste("Null distribution (", italic(R), ")"))
 )
 abline(v=RhoThreshold, col="magenta")
+
 ```
 
 #### 3-2.データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の全ての遺伝子ペアから偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価するための閾値となるコサイン係数を求める。
