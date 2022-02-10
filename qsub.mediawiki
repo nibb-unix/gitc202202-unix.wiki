@@ -1,7 +1,7 @@
 
 ファイルコピー （ローカル端末上からbias5へ）
   % cd ~/gitc/data/5_ngs
-  % scp ecoli.fastq ecoli_genome.fa username@bias5.nibb.ac.jp:
+  % scp ecoli.fastq ecoli_genome.fa user@bias5.nibb.ac.jp:
 
 bias5 にログイン
   % ssh user@bias5.nibb.ac.jp
@@ -25,7 +25,7 @@ qsub で実行
   [user@bias5-login ~] qsub exec_bowtie2.sh
 
 実行状況の確認。何も出力されなければ終了している。
-  [user@bias5-login ~] qstat -u username
+  [user@bias5-login ~] qstat -u user
 
 ログアウトしてリモート端末に戻る
   [user@bias5-login ~] exit
